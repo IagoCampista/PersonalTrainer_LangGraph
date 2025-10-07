@@ -1,0 +1,20 @@
+ipykernel
+ipywidgets
+python-dotenv
+langchain
+langchain-community
+groq
+langchain-groq
+google-generativeai
+langchain-google-genai
+
+# requirements.txt ATUALIZADO
+langgraph
+langchain-huggingface
+sentence-transformers # Necessário para HuggingFaceEmbeddings
+torch                # Dependência do sentence-transformers
+pinecone-client
+langchain-pinecone
+beautifulsoup4
+requests
+unstructured
